@@ -1,0 +1,3 @@
+created_by='Nikita2004'
+bulk = [{'title': 'Nikita', 'description': 'Learn Python', 'completed': False, 'created_by': 'Nikita2004', 'modify_by': 'System'}, {'title': 'Rahul', 'description': 'Complete Java project', 'completed': True, 'created_by': 'Nikita2004', 'modify_by': 'System'}, {'title': 'Priya', 'description': 'Prepare SQL queries', 'completed': False, 'created_by': 'Nikita2004', 'modify_by': 'System'}, {'title': 'Aman', 'description': 'Work on API integration', 'completed': True, 'created_by': 'Nikita2004', 'modify_by': 'System'}, {'title': 'Kiran', 'description': 'Revise OOP concepts', 'completed': False, 'created_by': 'Nikita2004', 'modify_by': 'System'}]
+bulk_id = []
